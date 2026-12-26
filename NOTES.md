@@ -1,4 +1,8 @@
-**Guess the move:** in a finished game, touch "Guess" and look for the next move. At each mistake a part of the board gets
-dark, and the move is in the light part. You can look for the moves of both players or of one.
+**The count proposes the dead stones** after the two passes. It is only a proposal: check it, and change it with a touch.
+Never in tournament mode.
 
-**Numbers on the stones:** those of the whole game, or of a variation from 1. In Settings, Board and stones.
+**Commented games:** two buttons beside the move go to the next and the previous comment or variation.
+
+**Names of the moves,** such as hane or tiger's mouth, beside the move. Off at the start: Settings, Board and stones.
+
+**Files of the Asian servers:** UGF, GIB and NGF open like SGF files. If a game looks wrong, please report it.
