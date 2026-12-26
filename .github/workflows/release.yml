@@ -13,6 +13,7 @@ jobs:
   publish:
     if: startsWith(github.event.head_commit.message, 'Release ')
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     env:
       GH_TOKEN: ${{ github.token }}
       MESSAGE: ${{ github.event.head_commit.message }}
@@ -27,7 +28,7 @@ jobs:
           [[ $subject =~ ^Release\ ([0-9]+(\.[0-9]+)+)$ ]] || { echo "::error::Not a version: $subject"; exit 1; }
           version=${BASH_REMATCH[1]}
           apk="kozaru-$version.apk"
-          curl -fsSL --retry 3 -o "$apk" "https://github.com/$SOURCE/releases/download/v$version/baduk-$version.apk"
+          curl -fsSL --retry 5 --retry-all-errors --connect-timeout 20 --max-time 90 -o "$apk" "https://github.com/$SOURCE/releases/download/v$version/baduk-$version.apk"
           tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           "$tools/apksigner" verify --print-certs "$apk" | grep -q "SHA-256 digest: $CERTIFICATE" ||
             { echo "::error::The app is not signed with the usual key"; exit 1; }
