@@ -1,5 +1,9 @@
-**Report an error in a problem**
+**Files of other apps**
 
-- At the end of a problem that seems wrong, touch "Report an error" and choose what is wrong
-- You see everything that will be sent before sending it. It opens a page of GitHub, or you can share the text as you prefer
-- Reports are public, and nothing is sent by itself
+- Open an SGF file from a chat, the mail or a file manager, or share it with Kozaru
+- Files with several games: choose which ones to add. Those already in Kozaru are marked
+- Old files with Chinese, Japanese and Korean names are read well
+
+**Commented games:** letters, triangles, squares, circles and crosses are on the board, also in the problems.
+
+**Double tap:** the stone that waits for the second tap pulses slowly. It can stay still: Settings, Touch.
