@@ -7,7 +7,7 @@
 > notice or lose your games: please do not rely on it yet.
 
 An Android app to record go games and explore variations, with problems, books, a calendar of tournaments, KataGo
-and online-go.com. In English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese and Korean.
+and online-go.com. In English, Italian, German, French, Spanish, Portuguese, Japanese, Chinese, Korean and Russian.
 
 This repository has the app to install, its news and the reports of its users.
 
