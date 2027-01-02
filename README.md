@@ -13,7 +13,7 @@ This repository has the app to install, its news and the reports of its users.
 
 ## Install
 
-1. On a phone with Android 8 or later, open the [latest version](https://github.com/enricodelazzari/kozaru/releases/latest)
+1. On a phone with Android 8 or later, open the [latest version](https://github.com/kozarugo/kozaru/releases/latest)
    and download the file `.apk`.
 2. Open it. The first time, Android asks to allow the browser to install apps.
 
@@ -21,7 +21,7 @@ From then on the app looks for new versions when it starts, and offers to instal
 
 ## Something is wrong?
 
-[Open an issue](https://github.com/enricodelazzari/kozaru/issues/new), in any language: tell what you did, what happened,
+[Open an issue](https://github.com/kozarugo/kozaru/issues/new), in any language: tell what you did, what happened,
 and the version, which is at the end of the settings. Issues are public: leave out what is private.
 
 The licences of the app and of what it contains are in its settings.
